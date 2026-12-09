@@ -21,7 +21,7 @@ A hands-on implementation of Random Forest Classification, covering ensemble lea
 ## 📁 Project Structure
 
 ```text
-03_Random_Forest/
+Day-26_Random_Forest/
 │
 ├── 01_Random_Forest.ipynb
 ├── README.md
