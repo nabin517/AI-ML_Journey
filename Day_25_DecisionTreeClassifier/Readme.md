@@ -5,7 +5,7 @@ A hands-on implementation of Decision Tree Classification, from scratch using Nu
 ## 📁 Project Structure
 
 ```text
-02_Decision_Tree/
+Day_25_DecisionTreeClassifier/
 ├── 01_Decision_Tree_From_Scratch.ipynb
 ├── 02_Decision_Tree_Using_Scikit_Learn.ipynb
 ├── README.md
