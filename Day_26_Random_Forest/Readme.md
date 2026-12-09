@@ -23,9 +23,7 @@ A hands-on implementation of Random Forest Classification, covering ensemble lea
 ```text
 03_Random_Forest/
 │
-├── 01_Random_Forest_Theory.ipynb
-├── 02_Random_Forest_Implementation.ipynb
-├── 03_Hyperparameter_Tuning.ipynb
+├── 01_Random_Forest.ipynb
 ├── README.md
 └── requirements.txt
 ```
