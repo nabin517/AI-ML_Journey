@@ -103,7 +103,7 @@ Precision, recall, and F1-score were 1.00 for all three classes on the test spli
 
 - Understood sequential ensemble learning.
 - Learned how Gradient Boosting uses negative gradients to improve predictions.
-- Explored the impact of learning rate, number of estimators, and tree depth.
+- Explored the impact of learning rate, number of estimators and tree depth.
 - Compared baseline and tuned model performance.
 - Used GridSearchCV for hyperparameter optimization.
 - Analyzed feature importance.
